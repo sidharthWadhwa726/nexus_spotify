@@ -1,0 +1,6 @@
+complete Pipeline/
+__pycache__/
+data/
+venv/
+.env*
+.cache
